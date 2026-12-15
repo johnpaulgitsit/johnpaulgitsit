@@ -24,7 +24,7 @@
   </g>
 
   <!-- text -->
-  <text x="56" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#E6EEE0" letter-spacing="0.5">John Paul</text>
+  <text x="56" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#E6EEE0" letter-spacing="0.5">. Johnpaul .</text>
   <line x1="58" y1="114" x2="118" y2="114" stroke="#6FA583" stroke-width="2"/>
   <text x="56" y="148" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#A8C3A0" letter-spacing="2">COMPUTER SCIENCE · IT &amp; INFRASTRUCTURE</text>
 </svg>
